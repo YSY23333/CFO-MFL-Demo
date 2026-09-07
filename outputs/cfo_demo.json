@@ -1,0 +1,16 @@
+{
+  "samples": 1801,
+  "ground_truth_interval": [
+    854,
+    1008
+  ],
+  "detected_intervals": [
+    [
+      860,
+      994
+    ]
+  ],
+  "threshold": 2.2817487270242,
+  "best_temporal_iou": 0.8709677419354839,
+  "figure": "/Users/ysy/Desktop/\u79d1\u7814/ICASSP2027/CFO_demo/outputs/cfo_demo.svg"
+}
